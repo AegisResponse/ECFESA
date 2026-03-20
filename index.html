@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elk Creek Firefighters & Emergency Services Association</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-badge">ECFESA</span>
+        <span class="logo-text">Elk Creek<br>Firefighters &<br>Emergency Services<br>Association</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="mission.html">Our Mission</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="impact.html">Community Impact</a></li>
+        <li><a href="bylaws.html">Bylaws</a></li>
+        <li><a href="join.html" class="nav-cta">Get Involved</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-flames">
+      <svg class="flame-svg" viewBox="0 0 1440 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,100 C200,20 400,180 600,80 C800,-20 1000,160 1200,60 C1350,0 1400,80 1440,60 L1440,200 L0,200 Z" fill="rgba(214,60,10,0.18)"/>
+        <path d="M0,140 C180,60 350,200 550,120 C750,40 950,200 1150,100 C1300,30 1400,120 1440,100 L1440,200 L0,200 Z" fill="rgba(214,60,10,0.10)"/>
+      </svg>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Community — Courage — Service</div>
+      <h1 class="hero-headline">Standing Behind<br>Those Who Stand<br><em>Between You &amp; Danger</em></h1>
+      <p class="hero-sub">The Elk Creek Firefighters &amp; Emergency Services Association is a community-run nonprofit proudly supporting the men and women of Elk Creek Fire Protection District.</p>
+      <div class="hero-actions">
+        <a href="join.html#donate" class="btn btn-fire">Donate Now</a>
+        <a href="join.html#list" class="btn btn-outline">Stay Connected</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">&#8595; Scroll to explore</div>
+  </header>
+
+  <!-- DISCLAIMER BANNER -->
+  <div class="disclaimer-bar">
+    <span>&#9432;</span> ECFESA is an independent community association that supports Elk Creek Fire Protection District. We are not an official agency of ECFPD.
+  </div>
+
+  <!-- STATS STRIP -->
+  <section class="stats-strip">
+    <div class="stat">
+      <span class="stat-num">20+</span>
+      <span class="stat-label">Years of Community Support</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">100%</span>
+      <span class="stat-label">Volunteer-Led Organization</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">$0</span>
+      <span class="stat-label">Overhead — Funds Go Directly to the District</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">501(c)(3)</span>
+      <span class="stat-label">Tax-Exempt Nonprofit</span>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section class="section what-we-do">
+    <div class="container">
+      <div class="section-label">What We Do</div>
+      <h2>Fueling the Mission<br>of Elk Creek Fire</h2>
+      <div class="cards-grid">
+        <div class="card card-red">
+          <div class="card-icon">🧯</div>
+          <h3>Training &amp; Equipment</h3>
+          <p>We fund EMT courses, purchase training gear like drag dummies, and ensure our firefighters have every tool to train as hard as they serve.</p>
+        </div>
+        <div class="card card-dark">
+          <div class="card-icon">🤝</div>
+          <h3>Member &amp; Family Support</h3>
+          <p>When members face personal crises, ECFESA is there — providing relief and standing alongside the families of those who serve.</p>
+        </div>
+        <div class="card card-red">
+          <div class="card-icon">🎪</div>
+          <h3>Community Events</h3>
+          <p>From the Elevation Celebration to the Conifer Christmas Parade, we bring the community together around the people keeping us safe.</p>
+        </div>
+        <div class="card card-dark">
+          <div class="card-icon">📢</div>
+          <h3>Outreach &amp; Visibility</h3>
+          <p>We amplify the positive presence of ECFPD through education, public events, and community engagement across the foothills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENTS PREVIEW -->
+  <section class="section events-preview">
+    <div class="container events-preview-inner">
+      <div>
+        <div class="section-label">Mark Your Calendar</div>
+        <h2>Upcoming Events</h2>
+        <p>Join us at our signature community events — great fun, great food, and every ticket supports Elk Creek Fire.</p>
+        <a href="events.html" class="btn btn-fire">See All Events</a>
+      </div>
+      <div class="event-cards-stack">
+        <div class="event-card-preview">
+          <span class="event-badge">Annual</span>
+          <h4>Elevation Celebration</h4>
+          <p>Our flagship fundraising gala — live music, raffle, and mountain community spirit at its finest.</p>
+        </div>
+        <div class="event-card-preview">
+          <span class="event-badge">Winter</span>
+          <h4>Big Chilli</h4>
+          <p>The ultimate chilli cook-off competition. Brave the cold, taste the best, vote for your favorite.</p>
+        </div>
+        <div class="event-card-preview">
+          <span class="event-badge">Holiday</span>
+          <h4>Conifer Christmas Parade</h4>
+          <p>Watch ECFESA march alongside ECFPD in this beloved annual tradition through the heart of Conifer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT TEASER -->
+  <section class="section impact-teaser">
+    <div class="container">
+      <div class="section-label">Community Impact</div>
+      <h2>Your Dollars at Work</h2>
+      <div class="impact-list">
+        <div class="impact-item">
+          <span class="impact-icon">🎓</span>
+          <div>
+            <strong>EMT Certification Classes</strong>
+            <p>Funded full EMT training programs for ECFPD volunteers, expanding emergency medical capacity on the mountain.</p>
+          </div>
+        </div>
+        <div class="impact-item">
+          <span class="impact-icon">🧟</span>
+          <div>
+            <strong>Training Equipment Purchases</strong>
+            <p>Purchased rescue drag dummies and other hands-on training tools so our crews are mission-ready every call.</p>
+          </div>
+        </div>
+        <div class="impact-item">
+          <span class="impact-icon">🎒</span>
+          <div>
+            <strong>Ralph Vance Education Fund</strong>
+            <p>Since 2002, supporting the ongoing education of ECFPD members in memory of firefighter Ralph Vance.</p>
+          </div>
+        </div>
+      </div>
+      <a href="impact.html" class="btn btn-outline">See Full Impact Report</a>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner-inner">
+      <h2>Ready to Make a Difference?</h2>
+      <p>Donate, join our mailing list, or show up at an event — every bit of support goes directly to keeping our community safer.</p>
+      <div class="hero-actions">
+        <a href="join.html#donate" class="btn btn-fire">Donate</a>
+        <a href="join.html#list" class="btn btn-outline-light">Join Mailing List</a>
+        <a href="join.html#volunteer" class="btn btn-outline-light">Volunteer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-badge small">ECFESA</span>
+        <p>Elk Creek Firefighters &amp; Emergency Services Association<br>
+        11993 Blackfoot Drive, Conifer, Colorado 80433</p>
+        <p class="footer-disclaimer">ECFESA is an independent 501(c)(3) nonprofit community association. We are not an official agency or department of Elk Creek Fire Protection District.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="mission.html">Our Mission</a>
+        <a href="events.html">Events</a>
+        <a href="impact.html">Community Impact</a>
+        <a href="bylaws.html">Bylaws</a>
+        <a href="join.html">Get Involved</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 Elk Creek Firefighters &amp; Emergency Services Association. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

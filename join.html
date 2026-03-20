@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Involved — ECFESA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-badge">ECFESA</span>
+        <span class="logo-text">Elk Creek<br>Firefighters &<br>Emergency Services<br>Association</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mission.html">Our Mission</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="impact.html">Community Impact</a></li>
+        <li><a href="bylaws.html">Bylaws</a></li>
+        <li><a href="join.html" class="nav-cta active">Get Involved</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-hero-sm">
+    <div class="page-hero-sm-content">
+      <div class="section-label">Take Action</div>
+      <h1>Get Involved</h1>
+    </div>
+  </div>
+
+  <div class="disclaimer-bar">
+    <span>&#9432;</span> ECFESA is an independent community association that supports Elk Creek Fire Protection District. We are not an official agency of ECFPD.
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <p class="lead" style="max-width:680px; margin-bottom:3rem;">There are three powerful ways to support Elk Creek Fire through ECFESA. Every donation, every name on our list, and every volunteer hour amplifies what this community can do for the people protecting it.</p>
+
+      <!-- DONATE SECTION -->
+      <div class="involvement-block" id="donate">
+        <div class="involvement-header">
+          <span class="involvement-number">01</span>
+          <h2>Donate</h2>
+        </div>
+        <div class="involvement-body">
+          <div class="involvement-desc">
+            <p>ECFESA is a 501(c)(3) nonprofit — your donations are tax-deductible. Every dollar given goes directly toward supporting ECFPD through training, equipment, member assistance, and community programs. We have zero paid staff, so 100% of your contribution serves the mission.</p>
+            <div class="donation-amounts">
+              <button class="amount-btn" data-amount="25" onclick="setAmount(25)">$25</button>
+              <button class="amount-btn" data-amount="50" onclick="setAmount(50)">$50</button>
+              <button class="amount-btn" data-amount="100" onclick="setAmount(100)">$100</button>
+              <button class="amount-btn" data-amount="250" onclick="setAmount(250)">$250</button>
+              <button class="amount-btn" data-amount="500" onclick="setAmount(500)">$500</button>
+              <button class="amount-btn amount-btn-custom" onclick="focusCustom()">Custom</button>
+            </div>
+            <div class="form-card" id="donateForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="donorFirst">First Name *</label>
+                  <input type="text" id="donorFirst" placeholder="Jane" />
+                </div>
+                <div class="form-group">
+                  <label for="donorLast">Last Name *</label>
+                  <input type="text" id="donorLast" placeholder="Smith" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="donorEmail">Email Address *</label>
+                <input type="email" id="donorEmail" placeholder="jane@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="donorAmount">Donation Amount ($) *</label>
+                <input type="number" id="donorAmount" placeholder="Enter amount" min="1" />
+              </div>
+              <div class="form-group">
+                <label for="donorNote">Dedication or Note (optional)</label>
+                <input type="text" id="donorNote" placeholder="In memory of, in honor of, or a note to ECFESA..." />
+              </div>
+              <div class="form-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="donorList" />
+                  <span>Also add me to the ECFESA community mailing list</span>
+                </label>
+              </div>
+              <button class="btn btn-fire btn-block" onclick="submitDonation()">
+                Proceed to Secure Donation &#8594;
+              </button>
+              <p class="form-disclaimer">Donations are processed securely. ECFESA is a registered 501(c)(3) nonprofit — donations are tax-deductible to the extent permitted by law. You will receive a confirmation email with your receipt.</p>
+            </div>
+            <div class="form-success hidden" id="donateSuccess">
+              <div class="success-icon">✓</div>
+              <h3>Thank You for Your Generosity!</h3>
+              <p>Your donation helps keep Elk Creek Fire's crews trained, equipped, and supported. A confirmation email is on its way to you.</p>
+            </div>
+          </div>
+          <aside class="involvement-aside">
+            <div class="sidebar-card">
+              <h4>What Your Gift Does</h4>
+              <ul>
+                <li><strong>$25</strong> — funds training supplies for one session</li>
+                <li><strong>$50</strong> — contributes to EMT course materials</li>
+                <li><strong>$100</strong> — supports one Ralph Vance Fund application</li>
+                <li><strong>$250</strong> — contributes to training equipment purchases</li>
+                <li><strong>$500+</strong> — makes a major impact on annual programs</li>
+              </ul>
+            </div>
+            <div class="sidebar-card">
+              <h4>Other Ways to Give</h4>
+              <p>King Soopers Community Rewards and other indirect giving programs also support ECFESA. Ask us about how to designate ECFESA as your preferred nonprofit through grocery or workplace giving programs.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- MAILING LIST SECTION -->
+      <div class="involvement-block" id="list">
+        <div class="involvement-header">
+          <span class="involvement-number">02</span>
+          <h2>Mailing List</h2>
+        </div>
+        <div class="involvement-body">
+          <div class="involvement-desc">
+            <p>Stay connected with what ECFESA and Elk Creek Fire are up to. Our mailing list is how we share event announcements, fundraising campaigns, community news, and calls for volunteers. We respect your inbox — no spam, just signal.</p>
+
+            <div class="list-tabs">
+              <button class="tab-btn active" id="joinTab" onclick="showTab('join')">Join the List</button>
+              <button class="tab-btn" id="removeTab" onclick="showTab('remove')">Remove Me</button>
+            </div>
+
+            <!-- Join Form -->
+            <div class="form-card" id="joinForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="listFirst">First Name *</label>
+                  <input type="text" id="listFirst" placeholder="Jane" />
+                </div>
+                <div class="form-group">
+                  <label for="listLast">Last Name *</label>
+                  <input type="text" id="listLast" placeholder="Smith" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="listEmail">Email Address *</label>
+                <input type="email" id="listEmail" placeholder="jane@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="listZip">Zip Code (optional)</label>
+                <input type="text" id="listZip" placeholder="80433" maxlength="5" />
+              </div>
+              <div class="form-group">
+                <label>I'm interested in: (optional)</label>
+                <div class="checkbox-group">
+                  <label class="checkbox-label"><input type="checkbox" name="interest" value="events" /> Event announcements</label>
+                  <label class="checkbox-label"><input type="checkbox" name="interest" value="volunteer" /> Volunteering opportunities</label>
+                  <label class="checkbox-label"><input type="checkbox" name="interest" value="membership" /> ECFESA membership</label>
+                  <label class="checkbox-label"><input type="checkbox" name="interest" value="fundraising" /> Fundraising campaigns</label>
+                </div>
+              </div>
+              <button class="btn btn-fire btn-block" onclick="submitList('join')">
+                Join the Mailing List &#8594;
+              </button>
+              <p class="form-disclaimer">Your information is never sold or shared with third parties. You can remove yourself from this list at any time using the "Remove Me" tab above.</p>
+            </div>
+
+            <!-- Remove Form -->
+            <div class="form-card hidden" id="removeForm">
+              <p style="margin-bottom:1.25rem;">We're sorry to see you go! Enter the email address you used to sign up and we'll remove you from the ECFESA mailing list promptly.</p>
+              <div class="form-group">
+                <label for="removeEmail">Email Address to Remove *</label>
+                <input type="email" id="removeEmail" placeholder="jane@example.com" />
+              </div>
+              <button class="btn btn-outline btn-block" onclick="submitList('remove')">
+                Remove Me from the List &#8594;
+              </button>
+              <p class="form-disclaimer">Removal requests are processed within 2 business days. You will receive a confirmation email. If you subscribed more than once with different addresses, please submit a request for each.</p>
+            </div>
+
+            <div class="form-success hidden" id="listSuccess">
+              <div class="success-icon">✓</div>
+              <h3 id="listSuccessTitle">You're on the List!</h3>
+              <p id="listSuccessMsg">Welcome to the ECFESA community. Watch your inbox for upcoming event announcements and news.</p>
+            </div>
+          </div>
+          <aside class="involvement-aside">
+            <div class="sidebar-card sidebar-card-fire">
+              <h4>What to Expect</h4>
+              <ul>
+                <li>Event announcements and dates</li>
+                <li>Volunteer call-outs</li>
+                <li>Fundraising campaigns</li>
+                <li>ECFPD community news</li>
+                <li>Membership opportunities</li>
+              </ul>
+            </div>
+            <div class="sidebar-card">
+              <h4>Your Privacy</h4>
+              <p>ECFESA will never sell or share your personal information. We send only relevant community updates — typically no more than 2–4 emails per month.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- VOLUNTEER SECTION -->
+      <div class="involvement-block" id="volunteer">
+        <div class="involvement-header">
+          <span class="involvement-number">03</span>
+          <h2>Volunteer &amp; Membership</h2>
+        </div>
+        <div class="involvement-body">
+          <div class="involvement-desc">
+            <p>ECFESA is powered entirely by volunteers. Whether you want to help at events, join a committee, or become a full member of the association, there's a place for you. Membership is open to anyone 18+ who is willing to pitch in.</p>
+            <p>To become an ECFESA member, petition the Board after meeting our minimum participation criteria: take part in at least 2 ECFESA activities within 12 months, or lead 1. It's really that simple.</p>
+            <div class="form-card" id="volunteerForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="volFirst">First Name *</label>
+                  <input type="text" id="volFirst" placeholder="Jane" />
+                </div>
+                <div class="form-group">
+                  <label for="volLast">Last Name *</label>
+                  <input type="text" id="volLast" placeholder="Smith" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="volEmail">Email Address *</label>
+                <input type="email" id="volEmail" placeholder="jane@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="volPhone">Phone Number (optional)</label>
+                <input type="tel" id="volPhone" placeholder="(303) 555-0100" />
+              </div>
+              <div class="form-group">
+                <label>I am a: (check all that apply)</label>
+                <div class="checkbox-group">
+                  <label class="checkbox-label"><input type="checkbox" name="voltype" value="community" /> Community member</label>
+                  <label class="checkbox-label"><input type="checkbox" name="voltype" value="ecfpd" /> Current ECFPD member</label>
+                  <label class="checkbox-label"><input type="checkbox" name="voltype" value="retired" /> Retired ECFPD member</label>
+                  <label class="checkbox-label"><input type="checkbox" name="voltype" value="ambassador" /> Community Ambassador</label>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="volMessage">Tell Us a Bit About Yourself (optional)</label>
+                <textarea id="volMessage" rows="3" placeholder="What draws you to ECFESA? Any skills or interests you'd like to contribute?"></textarea>
+              </div>
+              <button class="btn btn-fire btn-block" onclick="submitVolunteer()">
+                Express My Interest &#8594;
+              </button>
+              <p class="form-disclaimer">An ECFESA Board member will be in touch. There's no obligation — just a conversation about how you can be part of this community.</p>
+            </div>
+            <div class="form-success hidden" id="volunteerSuccess">
+              <div class="success-icon">✓</div>
+              <h3>We'll Be in Touch!</h3>
+              <p>Thank you for your interest in joining ECFESA. A Board member will reach out soon to tell you more about upcoming activities and how you can get involved.</p>
+            </div>
+          </div>
+          <aside class="involvement-aside">
+            <div class="sidebar-card">
+              <h4>Volunteer Roles</h4>
+              <ul>
+                <li>Event planning &amp; logistics</li>
+                <li>On-scene support &amp; rehab</li>
+                <li>Fundraising committee</li>
+                <li>Communications &amp; social media</li>
+                <li>Ralph Vance Fund committee</li>
+                <li>Ad hoc project teams</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-badge small">ECFESA</span>
+        <p>Elk Creek Firefighters &amp; Emergency Services Association<br>
+        11993 Blackfoot Drive, Conifer, Colorado 80433</p>
+        <p class="footer-disclaimer">ECFESA is an independent 501(c)(3) nonprofit community association. We are not an official agency or department of Elk Creek Fire Protection District.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="mission.html">Our Mission</a>
+        <a href="events.html">Events</a>
+        <a href="impact.html">Community Impact</a>
+        <a href="bylaws.html">Bylaws</a>
+        <a href="join.html">Get Involved</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 Elk Creek Firefighters &amp; Emergency Services Association. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    function setAmount(val) {
+      document.getElementById('donorAmount').value = val;
+      document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+      document.querySelector(`[data-amount="${val}"]`)?.classList.add('active');
+    }
+    function focusCustom() {
+      document.getElementById('donorAmount').focus();
+      document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+    }
+    function submitDonation() {
+      const first = document.getElementById('donorFirst').value.trim();
+      const email = document.getElementById('donorEmail').value.trim();
+      const amount = document.getElementById('donorAmount').value;
+      if (!first || !email || !amount) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+      document.getElementById('donateForm').classList.add('hidden');
+      document.getElementById('donateSuccess').classList.remove('hidden');
+    }
+    function showTab(tab) {
+      const joinForm = document.getElementById('joinForm');
+      const removeForm = document.getElementById('removeForm');
+      const joinTab = document.getElementById('joinTab');
+      const removeTab = document.getElementById('removeTab');
+      const success = document.getElementById('listSuccess');
+      success.classList.add('hidden');
+      if (tab === 'join') {
+        joinForm.classList.remove('hidden');
+        removeForm.classList.add('hidden');
+        joinTab.classList.add('active');
+        removeTab.classList.remove('active');
+      } else {
+        joinForm.classList.add('hidden');
+        removeForm.classList.remove('hidden');
+        removeTab.classList.add('active');
+        joinTab.classList.remove('active');
+      }
+    }
+    function submitList(action) {
+      const emailId = action === 'join' ? 'listEmail' : 'removeEmail';
+      const email = document.getElementById(emailId).value.trim();
+      if (!email) { alert('Please enter your email address.'); return; }
+      document.getElementById('joinForm').classList.add('hidden');
+      document.getElementById('removeForm').classList.add('hidden');
+      const success = document.getElementById('listSuccess');
+      const title = document.getElementById('listSuccessTitle');
+      const msg = document.getElementById('listSuccessMsg');
+      if (action === 'join') {
+        title.textContent = "You're on the List!";
+        msg.textContent = "Welcome to the ECFESA community. Watch your inbox for upcoming event announcements and news.";
+      } else {
+        title.textContent = "You've Been Removed";
+        msg.textContent = "Your removal request has been received and will be processed within 2 business days. You'll receive a confirmation email.";
+      }
+      success.classList.remove('hidden');
+    }
+    function submitVolunteer() {
+      const first = document.getElementById('volFirst').value.trim();
+      const email = document.getElementById('volEmail').value.trim();
+      if (!first || !email) { alert('Please fill in all required fields.'); return; }
+      document.getElementById('volunteerForm').classList.add('hidden');
+      document.getElementById('volunteerSuccess').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
